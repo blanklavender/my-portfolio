@@ -32,7 +32,7 @@ const Home = () => (
             <a href={UC_DAVIS} target="_blank" rel="noopener noreferrer" className="text-link">
               UC Davis
             </a>
-            , finishing my thesis and graduating in December 2026. Most of my days are spent in the{' '}
+            , finishing my thesis and graduating in March 2027. Most of my days are spent in the{' '}
             <a href={HRVIP_LAB} target="_blank" rel="noopener noreferrer" className="text-link">
               HRVIP Lab
             </a>{' '}
@@ -41,8 +41,8 @@ const Home = () => (
               REPAS
             </a>
             , a robot that looks after plants in a space habitat. It finds its way around hydroponic trays with
-            AprilTags and pose estimation, measures how tall the canopy has grown to within two centimetres using
-            depth alone, and rebuilds each plant in 3D so its growth can be followed day by day.
+            AprilTags and pose estimation, measures how tall the canopy has grown, repeatable to under a centimetre, from
+            depth, and rebuilds each plant in 3D so its growth can be followed day by day.
           </p>
           <p>
             Before UC Davis I studied Computer Engineering with a minor in AI at the University of Mumbai, where I
@@ -76,8 +76,8 @@ const Home = () => (
               </a>
             </div>
             <div className="callout mt-6">
-              Open to full-time roles as {lookingFor.slice(0, -1).join(', ')} or {lookingFor.at(-1)}, from December
-              2026. <Link to="/contact">Get in touch →</Link>
+              Open to full-time roles as {lookingFor.slice(0, -1).join(', ')} or {lookingFor.at(-1)}, from March
+              2027. <Link to="/contact">Get in touch →</Link>
             </div>
           </div>
           <div className="home-cards grid grid-cols-2 gap-2">
@@ -86,7 +86,7 @@ const Home = () => (
               Go to work →
             </Link>
             <a href={CV_URL} target="_blank" rel="noopener noreferrer" className="quick-link">
-              <small>One page, CV</small>
+              <small>One page, PDF</small>
               View Resume →
             </a>
           </div>

@@ -10,7 +10,7 @@ const Footer = () => (
           rsms.me
         </a>
         <br />
-        <span className="dim">Last updated Oct 5, 2026</span>
+        <span className="dim">Last updated Dec 7, 2026</span>
       </p>
       <p className="flex items-baseline gap-4">
         <a href={LINKEDIN} target="_blank" rel="noopener noreferrer">LinkedIn</a>

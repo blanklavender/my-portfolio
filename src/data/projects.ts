@@ -72,24 +72,24 @@ export const projects: Project[] = [
     context:
       'REPAS studies how robots can farm on their own during long-duration missions, as part of NASA space-habitat research at the UC Davis Center for Spaceflight Research. The robot has to find the hydroponic trays, measure each plant and track its growth over days, with no person checking the readings. I work with agriculturists and engineers to build the perception pipeline that does this from RGB-D cameras.',
     metrics: [
-      { value: '< 2 cm', label: 'canopy height error' },
-      { value: '> 95%', label: 'alignment between 3D captures' },
+      { value: '± 0.9 cm', label: 'canopy height repeatability' },
+      { value: '3.4 mm', label: 'median 6-DoF pose error' },
       { value: '< 0.2 px', label: 'camera reprojection error' },
     ],
     title: 'CV Pipeline for Autonomous Space Farming',
     intro: 'Robot vision pipeline that tracks plant growth in a space habitat from RGB-D cameras, built as a Graduate Student Researcher at the HRVIP Lab, UC Davis.',
     domains: ['Research', 'Computer Vision', '3D'],
     period: '2025 – present',
-    stack: ['Python', 'C++', 'OpenCV', 'Open3D', 'RGB-D cameras', 'AprilTags', 'Meta SAM', 'FoundationPose'],
+    stack: ['Python', 'OpenCV', 'Open3D', 'PyTorch', 'RGB-D cameras', 'AprilTags', 'SAM3', 'FoundationPose'],
     contributions: [],
     sections: [
       {
         title: 'Depth-based canopy detection',
         video: 'https://youtu.be/DAvp9Ysx8B8',
         points: [
-          'Estimated plant canopy height purely from depth and geometry, with no learned model, reaching under 2 cm accuracy.',
-          'Processed RGB-D point clouds with OpenCV, Open3D and C++, aligning depth to the tray plane before measuring.',
-          'Segmented growing plants with Meta SAM so the height estimate follows each plant as it changes shape.',
+          'Estimated plant canopy height from depth back-projection and tray geometry, with ± 0.9 cm repeatability across 11 captures and no catastrophic failures.',
+          'Processed RGB-D point clouds in Python with OpenCV and Open3D, aligning depth to the tray plane before measuring.',
+          'Segmented growing plants with SAM3 so the height estimate follows each plant as it changes shape.',
         ],
       },
       {
@@ -106,7 +106,7 @@ export const projects: Project[] = [
         points: [
           'Built the visual localization pipeline with AprilTags and RGB-D camera SDKs so the robot can place itself relative to the growth trays.',
           'Calibrated the cameras to under 0.2 px reprojection error.',
-          'Used NVIDIA FoundationPose for 6-DoF pose of tray components to keep localization stable between visits.',
+          'Estimated the 6-DoF pose of the hydroponic system from ToF scans with NVIDIA FoundationPose and point-to-plane ICP, reaching 3.4 mm median point-to-surface error (90% of points within 11 mm).',
         ],
       },
     ],

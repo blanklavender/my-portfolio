@@ -1,8 +1,8 @@
-// Résumé facts shown on the home page. Source: 2026_July_Mahima_Resume_ML.pdf.
+// Résumé facts shown on the home page. Source: general resume (Dec 2026).
 
 export const headline = "I'm a software engineer and computer vision researcher living in the United States.";
 
-export const lookingFor = ['Software Engineer', 'ML Engineer', 'Perception Engineer'];
+export const lookingFor = ['Software Engineer', 'ML Engineer', 'Perception Engineer', 'Applied AI Engineer'];
 
 /** Three columns, each split into labelled groups. */
 export const skillColumns: { title: string; groups: { label: string; items: string[] }[] }[] = [
@@ -35,7 +35,7 @@ export const skillColumns: { title: string; groups: { label: string; items: stri
       { label: 'Databases', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Firebase'] },
       {
         label: 'Systems & tools',
-        items: ['Docker', 'Linux', 'AWS', 'Git/GitHub', 'Distributed systems', 'ChatGPT', 'Claude'],
+        items: ['Docker', 'Linux', 'AWS', 'Git/GitHub', 'ChatGPT', 'Claude'],
       },
     ],
   },

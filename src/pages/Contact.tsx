@@ -5,7 +5,7 @@ import { EMAIL, GITHUB, LINKEDIN } from '../links';
 
 const details = [
   { label: 'Email', value: EMAIL, href: `mailto:${EMAIL}` },
-  { label: 'Location', value: 'Davis, California' },
+  { label: 'Location', value: 'San Francisco, California' },
   { label: 'Open to', value: `Full-time ${lookingFor.join(', ')} roles, and research collaborations` },
   { label: 'Elsewhere', value: 'LinkedIn', href: LINKEDIN, extra: { value: 'GitHub', href: GITHUB } },
 ];
@@ -32,7 +32,7 @@ const Contact = () => {
           <div className="s2 t2">
             <h2 className="section-heading">Open to full-time opportunities</h2>
             <p className="mt-3 secondary">
-              I'm graduating in December 2026 and looking for a full-time role. I'm always happy to talk with people
+              I'm graduating in March 2027 and looking for a full-time role. I'm always happy to talk with people
               working on perception, ML systems or hard software problems. If you think I could help your team, send
               me a note.
             </p>
